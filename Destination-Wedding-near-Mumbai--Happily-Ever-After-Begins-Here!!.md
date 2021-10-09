@@ -17,8 +17,11 @@ With a destination wedding we sum up the importance of the guest experience: _�
 _For Budget Enquiry Contact Us:_ **[022-43332000](tel:022-43332000), [+91 7875840400](tel:+91 7875840400), [+91 7875630300](tel:+91 7875630300)**
 
 _You can also contact us through Mail: _
+
 **[sales@dukesretreat.com](mailto:sales@dukesretreat.com)**
+
 **[reservations@dukesretreat.com](mailto:reservations@dukesretreat.com)**
+
 **[hotel@dukesretreat.com](mailto:hotel@dukesretreat.com)**
 
 _You can directly meet us at_ **Sadhana Rayon House, D.N.Road, Mumbai - 400 001. Tel: 022-43332000 | Fax: 022-22620219**
